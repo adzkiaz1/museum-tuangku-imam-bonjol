@@ -1,0 +1,193 @@
+
+/* PENGATURAN DASAR */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4ed;
+    color: #333;
+    line-height: 1.7;
+}
+
+/* CONTAINER */
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+    background-color: white;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+/* HEADER */
+header {
+    background-color: #244b3c;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+header img {
+    max-width: 100%;
+    height: auto;
+    border: 5px solid #d6ad60;
+    border-radius: 10px;
+}
+
+/* NAVIGASI */
+nav {
+    background-color: #17382c;
+    text-align: center;
+    padding: 15px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    display: inline-block;
+    font-weight: bold;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #d6ad60;
+    color: #17382c;
+    border-radius: 5px;
+}
+
+/* BAGIAN SECTION */
+section {
+    padding: 30px;
+    margin: 20px;
+    background-color: #ffffff;
+    border-bottom: 2px solid #e5dfd0;
+}
+
+section h2 {
+    color: #244b3c;
+    font-size: 25px;
+    margin-bottom: 15px;
+    border-left: 5px solid #d6ad60;
+    padding-left: 12px;
+}
+
+section h3 {
+    color: #9a7134;
+    font-size: 19px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+section p {
+    text-align: justify;
+    font-size: 15px;
+    margin-bottom: 15px;
+    color: #444;
+}
+
+/* BAGIAN KOLEKSI */
+#koleksi {
+    background-color: #f8f6ef;
+    border-radius: 8px;
+}
+
+#koleksi h3 {
+    background-color: #244b3c;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+/* BAGIAN VISI DAN MISI */
+#visi-misi {
+    background-color: #f4f0e5;
+    border-radius: 8px;
+}
+
+#visi-misi h3 {
+    color: #244b3c;
+}
+
+/* BAGIAN KONTAK */
+#kontak {
+    background-color: #f8f6ef;
+    border-radius: 8px;
+}
+
+#kontak a {
+    color: #24704e;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+#kontak a:hover {
+    color: #b1843c;
+    text-decoration: underline;
+}
+
+/* FOOTER */
+footer {
+    background-color: #17382c;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+    border-top: 4px solid #d6ad60;
+}
+
+/* EFEK HOVER SECTION */
+section {
+    transition: 0.3s;
+}
+
+/* TAMPILAN HP / MOBILE */
+@media screen and (max-width: 768px) {
+
+    .container {
+        width: 100%;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    nav {
+        position: static;
+    }
+
+    nav a {
+        padding: 8px;
+        font-size: 12px;
+    }
+
+    section {
+        padding: 20px;
+        margin: 10px;
+    }
+
+    section h2 {
+        font-size: 21px;
+    }
+
+    section h3 {
+        font-size: 17px;
+    }
+
+    section p {
+        font-size: 14px;
+    }
+}
